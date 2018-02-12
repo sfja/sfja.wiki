@@ -2,9 +2,7 @@
 
 http://proofcafe.org/sf/
 
-ビルド状況: http://proofcafe.org/jenkins/job/Sfja/
-
-(githubにpushすると自動で反映されます。)
+ビルド状況: [![CircleCI](https://circleci.com/gh/sfja/sfja.svg?style=svg)](https://circleci.com/gh/sfja/sfja)
 
 ## 翻訳上の注意点
 * 文字コード: UTF-8
