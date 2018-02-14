@@ -1,8 +1,13 @@
-## 最新版
+## 最新リリース版
 
 http://proofcafe.org/sf/
 
-ビルド状況: [![CircleCI](https://circleci.com/gh/sfja/sfja.svg?style=svg)](https://circleci.com/gh/sfja/sfja)
+## ビルド状況
+
+|v8.3pl5(master)|v8.4pl6|v8.5pl3|
+|---------------|-------|-------|
+|[![CircleCI](https://circleci.com/gh/sfja/sfja/tree/master.svg?style=svg)](https://circleci.com/gh/sfja/sfja/tree/master)|[![CircleCI](https://circleci.com/gh/sfja/sfja/tree/v8.4pl6.svg?style=svg)](https://circleci.com/gh/sfja/sfja/tree/v8.4pl6)||
+
 
 ## 翻訳上の注意点
 * 文字コード: UTF-8
