@@ -31,15 +31,26 @@ http://proofcafe.org/sf/
 メンバーのだれか https://github.com/sfja に連絡をとってもらえれば、コミット権をお渡しします。
 あるいはforkしてpull requestを送っていただいてもかまいません。
 
+### fork
+
+github上でforkする。
+
 ### 最新版の取得
 
 最初は
 
-    git clone git@github.com:sfja/sfja.git
+    git clone git@github.com:john-doe/sfja.git
+
+バージョン依存の修正をするときはそのブランチをチェックアウト
+
+    # v8.5pl3 に特有のエラーを修正する場合
+    git checkout -b v8.5pl3
 
 それ以降は
 
-    git pull
+    git pull --rebase origin/v8.5pl3
+    # バージョン非依存の更新の場合は master ブランチ
+    git pull --rebase origin/master
 
 ### 翻訳
 
@@ -63,6 +74,8 @@ Hoge_J.vを好きなエディタで翻訳する。
 
     git push
 
-自動で http://proofcafe.org/sf/ が最新版に更新されるので、それを確認する。
+### Pull Request
 
+[sfja/sfja](https://github.com/sfja/sfja/) の対応するブランチにPull Requestを出す。
 
+コミッタの誰かがマージする(はず…)
